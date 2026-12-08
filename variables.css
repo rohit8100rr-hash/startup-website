@@ -1,0 +1,34 @@
+:root {
+  --bg-primary: #F7F5F0;
+  --bg-secondary: #EFECE6;
+  --bg-card: #FAF8F4;
+  --bg-dark: #1A1918;
+  --bg-dark-elevated: #252320;
+
+  --text-primary: #1A1918;
+  --text-secondary: #6E6A63;
+  --text-muted: #969086;
+  --text-inverse: #F7F5F0;
+
+  --accent-gold: #C5A059;
+  --accent-terracotta: #9E6B4B;
+  --accent-olive: #5C6352;
+  --border-subtle: rgba(26, 25, 24, 0.11);
+  --border-strong: rgba(26, 25, 24, 0.24);
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  --container-max: 1360px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-space: clamp(4.5rem, 9vw, 8.5rem);
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-pill: 999px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 240ms var(--ease-editorial);
+  --transition-med: 480ms var(--ease-editorial);
+  --transition-slow: 850ms var(--ease-editorial);
+}

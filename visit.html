@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Salkia Flagship — Shine Luxury Watch House</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/sections.css" />
+</head>
+<body>
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true"></div>
+
+  <header class="site-header is-scrolled">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 46C14 39 16 20 31 15C44 11 53 22 44 33C36 42 20 40 24 52C27 61 47 60 56 49" stroke="#1A1918" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M12 57C28 53 45 53 58 56" stroke="#C5A059" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-wordmark__name">Shine Luxury</span>
+          <span class="brand-wordmark__sub">Salkia · Howrah · Kolkata</span>
+        </span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="catalog.html">Watch Vault</a></li>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="visit.html" class="is-current">Hours &amp; Map</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-bag>Bag <span class="bag-badge" data-bag-count>0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 7.5rem;">
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Howrah &amp; Kolkata Counters</span>
+            <h1 class="section-title" style="margin-top: 0.65rem;">Visit our <em>Salkia</em> watch counter</h1>
+          </div>
+          <span class="hand-note">2 mins from Salkia Great Eastern Showroom</span>
+        </div>
+
+        <div class="visit-grid" data-reveal>
+          <div class="hours-card">
+            <div>
+              <span class="eyebrow">Main Flagship</span>
+              <h2 style="font-family: var(--font-serif); font-size: 1.75rem; margin-top: 0.5rem;">
+                1, Narayan Chandra Sen Lane, Babudanga
+              </h2>
+              <p style="color: var(--text-secondary); font-size: 0.94rem; margin-top: 0.35rem;">
+                Salkia, Howrah – 711106, West Bengal (Near Salkia Chowrasta / Great Eastern Showroom)
+              </p>
+            </div>
+            <ul class="hours-list">
+              <li><span>Monday – Saturday</span><strong>11:00 AM – 9:30 PM</strong></li>
+              <li><span>Sunday</span><strong>11:30 AM – 9:00 PM</strong></li>
+              <li><span>Kolkata Counter</span><strong>Dumdum Branch</strong></li>
+              <li><span>Direct Desk</span><strong>+91 79800 88606 / +91 93305 44577</strong></li>
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <a href="https://maps.google.com/?q=1+Narayan+Chandra+Sen+Lane+Salkia+Howrah+711106" target="_blank" rel="noopener" class="btn btn-primary">Directions on Google Maps ↗</a>
+              <a href="https://wa.me/917980088606" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Store Desk ↗</a>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              title="Shine Luxury Salkia Map"
+              loading="lazy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=88.3380%2C22.6020%2C88.3560%2C22.6160&amp;layer=mapnik&amp;marker=22.6090%2C88.3470">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Shine Luxury Salkia, Howrah</span>
+      <a href="../index.html">← Back to Home</a>
+    </div>
+  </footer>
+
+  <div id="overlay-backdrop" class="overlay-backdrop"></div>
+  <aside id="bag-drawer" class="bag-drawer">
+    <div class="bag-drawer__head">
+      <strong style="font-family: var(--font-serif); font-size: 1.5rem;">Your Watch Bag</strong>
+      <button type="button" data-close-overlay>✕</button>
+    </div>
+    <div id="bag-items" class="bag-drawer__body"></div>
+    <div class="bag-drawer__foot">
+      <div style="display: flex; justify-content: space-between;"><span>Subtotal</span><strong id="bag-subtotal">₹0</strong></div>
+      <input id="bag-area-input" type="text" placeholder="Enter delivery area in Howrah / Kolkata" style="padding: 0.7rem; border: 1px solid var(--border-strong);" />
+      <button type="button" id="whatsapp-checkout-btn" class="btn btn-primary">Order COD via WhatsApp ↗</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast"></div>
+  <script src="../js/data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 68" fill="none">
+  <path d="M18 44C12 37 14 21 27 17C38 13 46 22 39 31C32 39 19 37 22 48C25 57 42 56 50 46"
+        stroke="#1A1918" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 54C26 51 44 50 58 53"
+        stroke="#C5A059" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="68" y="34" font-family="'Cormorant Garamond', Georgia, serif" font-size="27" font-weight="600" letter-spacing="2.5" fill="#1A1918">SHINE LUXURY</text>
+  <text x="70" y="50" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" font-weight="500" letter-spacing="3.2" fill="#6E6A63">SALKIA · HOWRAH · KOLKATA</text>
+  <path d="M244 16C244 21 246 23 251 23C246 23 244 25 244 30C244 25 242 23 237 23C242 23 244 21 244 16Z"
+        stroke="#C5A059" stroke-width="1.4" stroke-linejoin="round"/>
+</svg>
